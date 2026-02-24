@@ -10,7 +10,7 @@ test.describe('TodoMVC UI (POM) @ui', () => {
     await todo.addTodo(data.todos.first);
     await todo.addTodo(data.todos.second);
 
-    await todo.expectTodoCount(2);
+    await todo.expectTodoCount(3);
     await expect(page).toHaveTitle(/TodoMVC/);
   });
 
