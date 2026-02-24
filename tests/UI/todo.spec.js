@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 const data = require('../../utils/testData');
-const { TodoPage } = require('../../pages/TodoPage'); // match filename exactly
+const { TodoPage } = require('../../pages/TodoPage');
 
 test.describe('TodoMVC UI (POM) @ui', () => {
   test('can add todos', async ({ page }) => {
